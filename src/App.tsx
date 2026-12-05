@@ -102,7 +102,7 @@ export default function App() {
   const [files, setFiles] = useState<InspectedFile[]>([])
   const [sourceFiles, setSourceFiles] = useState<File[]>([])
   const [target, setTarget] = useState('')
-  const [mode, setMode] = useState<DeckMode>('image')
+  const [mode, setMode] = useState<DeckMode>('docs')
   const [autoSwitched, setAutoSwitched] = useState(false)
   const [bitrate, setBitrate] = useState('192k')
   const [sampleRate, setSampleRate] = useState('48000')
@@ -257,7 +257,7 @@ export default function App() {
     <div className="deck-layout">
       <header className="brand-row">
         <div className="brand-mark"><div className="brand-glyph"><Activity size={25}/></div><div><div className="brand-kicker">PERSONAL FILE TRANSMUTATION SYSTEM</div><h1>MORPH<span>DECK</span><sup>®</sup></h1></div></div>
-        <div className="model-tag"><span className="led"/> MDK-2000 <span className="tag-divider"/> PHASE 01</div>
+        <div className="model-tag"><span className="led"/> MDK-2000 <span className="tag-divider"/> SYS.READY // v2.0</div>
       </header>
 
       <section className="console" aria-label="MORPHDECK conversion console">
