@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://morphdeck.vercel.app"><strong>⚡ OPEN THE LIVE DEMO →</strong></a>
+  <a href="https://morphdeck-nu.vercel.app/"><strong>⚡ OPEN THE LIVE DEMO →</strong></a>
 </p>
 
 <p align="center">
